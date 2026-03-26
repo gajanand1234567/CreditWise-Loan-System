@@ -24,7 +24,7 @@ I realized the standard data wasn't telling the whole story. To help the model "
 In banking, **Precision** is king. We want to be absolutely sure when we say "Yes" to a loan. I tested three different approaches:
 
 * **Logistic Regression (The Champion)** 
-  After adding my new features, this became the top performer. It hit **88% Accuracy** with a good balance of precision and recall but not better than Naive bayes.
+  After adding my new features, this became the top performer. It hit **88% Accuracy** with **76% Precision**  but not better than Naive bayes.
 * **Naive Bayes** 
   This model was very "cautious." It had the highest **Precision 81%** and **86% Accuarcy** which is perfect if the bank wants to be extra safe and only approve the very best applicants.
 * **KNN** 
